@@ -577,7 +577,7 @@ function GuiaCatamarca() {
             </div>
 
             <a
-              href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20organizar%20mi%20viaje%20por%20Catamarca."
+              href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20organizar%20mi%20viaje%20por%20Catamarca."
               target="_blank"
               rel="noopener noreferrer"
             >

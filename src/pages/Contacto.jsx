@@ -105,7 +105,7 @@ function Contacto() {
           <div className="contacto-rapido-actions">
 
             <a
-              href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20realizar%20una%20consulta%20a%20MT%20Tours%20%26%20Transfers."
+              href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20realizar%20una%20consulta%20a%20MT%20Tours%20%26%20Transfers."
               target="_blank"
               rel="noopener noreferrer"
               className="contacto-rapido-whatsapp"
@@ -168,7 +168,7 @@ function Contacto() {
               </p>
 
               <a
-                href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20consultar%20por%20excursiones%20y%20turismo%20en%20Catamarca."
+                href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20consultar%20por%20excursiones%20y%20turismo%20en%20Catamarca."
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -187,7 +187,7 @@ function Contacto() {
               </p>
 
               <a
-                href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20consultar%20por%20un%20servicio%20de%20transfer."
+                href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20consultar%20por%20un%20servicio%20de%20transfer."
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -206,7 +206,7 @@ function Contacto() {
               </p>
 
               <a
-                href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20consultar%20por%20servicios%20de%20traslados%20para%20empresa."
+                href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20consultar%20por%20servicios%20de%20traslados%20para%20empresa."
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -226,7 +226,7 @@ function Contacto() {
               </p>
 
               <a
-                href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20organizar%20un%20viaje%20personalizado%20en%20Catamarca."
+                href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20organizar%20un%20viaje%20personalizado%20en%20Catamarca."
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -353,7 +353,7 @@ function Contacto() {
 <div className="contacto-cta-actions">
 
   <a
-    href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20realizar%20una%20consulta%20a%20MT%20Tours%20%26%20Transfers."
+    href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20realizar%20una%20consulta%20a%20MT%20Tours%20%26%20Transfers."
     target="_blank"
     rel="noopener noreferrer"
     className="contacto-cta-button"

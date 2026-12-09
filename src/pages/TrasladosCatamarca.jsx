@@ -101,7 +101,7 @@ function TrasladosCatamarca() {
 
           <div className="traslados-hero-actions">
             <a
-              href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20solicitar%20un%20traslado%20en%20Catamarca."
+              href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20solicitar%20un%20traslado%20en%20Catamarca."
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -137,7 +137,7 @@ function TrasladosCatamarca() {
               <h3 style={{ marginTop: 0 }}>{name}</h3>
               <p style={{ color: "rgba(255,255,255,.7)" }}>{note}</p>
               <strong style={{ marginTop: "auto", fontSize: "1.65rem" }}>{price}</strong>
-              <a href={`https://wa.me/5493834696065?text=${encodeURIComponent(`Hola, quiero consultar ${name}.`)}`} target="_blank" rel="noopener noreferrer" style={{ marginTop: "18px", color: "#f4b400", textDecoration: "none", fontWeight: 800 }}>Consultar →</a>
+              <a href={`https://wa.me/5493834951771?text=${encodeURIComponent(`Hola, quiero consultar ${name}.`)}`} target="_blank" rel="noopener noreferrer" style={{ marginTop: "18px", color: "#f4b400", textDecoration: "none", fontWeight: 800 }}>Consultar →</a>
             </article>
           ))}
         </div>
@@ -285,7 +285,7 @@ function TrasladosCatamarca() {
     </div>
 
     <a
-      href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20solicitar%20informaci%C3%B3n%20sobre%20servicios%20de%20traslados%20para%20una%20empresa."
+      href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20solicitar%20informaci%C3%B3n%20sobre%20servicios%20de%20traslados%20para%20una%20empresa."
       target="_blank"
       rel="noopener noreferrer"
     >
@@ -413,7 +413,7 @@ function TrasladosCatamarca() {
           </ul>
 
           <a
-            href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20consultar%20por%20un%20transfer%20desde%20el%20Aeropuerto%20de%20Catamarca."
+            href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20consultar%20por%20un%20transfer%20desde%20el%20Aeropuerto%20de%20Catamarca."
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -638,7 +638,7 @@ function TrasladosCatamarca() {
         </div>
 
         <a
-          href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20consultar%20por%20servicios%20de%20traslados%20para%20una%20empresa."
+          href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20consultar%20por%20servicios%20de%20traslados%20para%20una%20empresa."
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -773,7 +773,7 @@ function TrasladosCatamarca() {
         </p>
 
         <a
-          href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20solicitar%20presupuesto%20para%20un%20traslado."
+          href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20solicitar%20presupuesto%20para%20un%20traslado."
           target="_blank"
           rel="noopener noreferrer"
         >

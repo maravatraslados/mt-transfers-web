@@ -840,7 +840,7 @@ function GuiaCapitalCatamarca() {
         </div>
 
         <a
-          href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20consultar%20por%20traslados%20o%20excursiones%20desde%20San%20Fernando%20del%20Valle%20de%20Catamarca."
+          href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20consultar%20por%20traslados%20o%20excursiones%20desde%20San%20Fernando%20del%20Valle%20de%20Catamarca."
           target="_blank"
           rel="noopener noreferrer"
         >

@@ -127,7 +127,7 @@ function CircuitoIntegralCatamarca() {
             <p><strong>Salida:</strong> San Fernando del Valle de Catamarca</p>
 
             <a
-              href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20para%20el%20Circuito%20Integral%20de%20Catamarca."
+              href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20para%20el%20Circuito%20Integral%20de%20Catamarca."
               target="_blank"
               rel="noopener noreferrer"
               className="tour-detail-whatsapp"
@@ -466,7 +466,7 @@ function CircuitoIntegralCatamarca() {
             </p>
 
             <a
-              href="https://wa.me/5493834696065?text=Hola%2C%20quiero%20reservar%20el%20Circuito%20Integral%20de%20Catamarca.%20Somos%20___%20personas%20y%20queremos%20viajar%20el%20___%2F___%2F___."
+              href="https://wa.me/5493834951771?text=Hola%2C%20quiero%20reservar%20el%20Circuito%20Integral%20de%20Catamarca.%20Somos%20___%20personas%20y%20queremos%20viajar%20el%20___%2F___%2F___."
               target="_blank"
               rel="noopener noreferrer"
               className="final-cta-button"

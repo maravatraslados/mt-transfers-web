@@ -125,7 +125,7 @@ function TrasladosLaRioja() {
           "@type": "TravelAgency",
           name: "MT Tours & Transfers",
           url: "https://mttransfers.com/",
-          telephone: "+54 9 383 469-6065",
+          telephone: "+54 9 383 495-1771",
         },
         areaServed: ["La Rioja", "Catamarca", "Fiambalá", "Chilecito", "Noroeste Argentino"],
         url: "https://mttransfers.com" + PATH,

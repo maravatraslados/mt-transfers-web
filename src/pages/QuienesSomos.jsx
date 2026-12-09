@@ -415,7 +415,7 @@ function QuienesSomos() {
           </p>
 
           <a
-            href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20realizar%20una%20consulta%20a%20MT%20Tours%20%26%20Transfers."
+            href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20realizar%20una%20consulta%20a%20MT%20Tours%20%26%20Transfers."
             target="_blank"
             rel="noopener noreferrer"
             className="quienes-cta-button"

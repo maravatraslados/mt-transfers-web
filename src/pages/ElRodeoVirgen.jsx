@@ -233,7 +233,7 @@ function ElRodeoVirgen() {
             </div>
 
             <a
-              href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20para%20la%20excursi%C3%B3n%20El%20Rodeo%20%2B%20Virgen%20del%20Valle."
+              href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20para%20la%20excursi%C3%B3n%20El%20Rodeo%20%2B%20Virgen%20del%20Valle."
               target="_blank"
               rel="noopener noreferrer"
               className="tour-detail-whatsapp"
@@ -1032,7 +1032,7 @@ function ElRodeoVirgen() {
             </p>
 
             <a
-              href="https://wa.me/5493834696065?text=Hola%2C%20quiero%20consultar%20por%20la%20excursi%C3%B3n%20El%20Rodeo%20%2B%20Virgen%20del%20Valle.%20Somos%20___%20personas%20y%20queremos%20viajar%20el%20___%2F___%2F___."
+              href="https://wa.me/5493834951771?text=Hola%2C%20quiero%20consultar%20por%20la%20excursi%C3%B3n%20El%20Rodeo%20%2B%20Virgen%20del%20Valle.%20Somos%20___%20personas%20y%20queremos%20viajar%20el%20___%2F___%2F___."
               target="_blank"
               rel="noopener noreferrer"
               className="final-cta-button"

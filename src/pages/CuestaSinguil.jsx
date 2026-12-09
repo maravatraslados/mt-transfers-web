@@ -268,7 +268,7 @@ function CuestaSinguil() {
 
 
             <a
-              href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20para%20la%20excursi%C3%B3n%20Cuesta%20de%20Singuil%20%2B%20Balcozna%20de%20%2490.000%20por%20persona."
+              href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20para%20la%20excursi%C3%B3n%20Cuesta%20de%20Singuil%20%2B%20Balcozna%20de%20%2490.000%20por%20persona."
               target="_blank"
               rel="noopener noreferrer"
               className="tour-detail-whatsapp"
@@ -1374,7 +1374,7 @@ function CuestaSinguil() {
 
 
             <a
-              href="https://wa.me/5493834696065?text=Hola%2C%20quiero%20consultar%20disponibilidad%20para%20la%20excursi%C3%B3n%20Cuesta%20de%20Singuil%20%2B%20Balcozna%20de%20%2490.000%20por%20persona.%20Somos%20___%20personas%20y%20queremos%20viajar%20el%20___%2F___%2F___."
+              href="https://wa.me/5493834951771?text=Hola%2C%20quiero%20consultar%20disponibilidad%20para%20la%20excursi%C3%B3n%20Cuesta%20de%20Singuil%20%2B%20Balcozna%20de%20%2490.000%20por%20persona.%20Somos%20___%20personas%20y%20queremos%20viajar%20el%20___%2F___%2F___."
               target="_blank"
               rel="noopener noreferrer"
               className="final-cta-button"

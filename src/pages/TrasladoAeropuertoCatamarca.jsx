@@ -2,7 +2,7 @@ import SiteHeader from "../SiteHeader";
 import SiteFooter from "../SiteFooter";
 
 const WHATSAPP =
-  "https://wa.me/5493834696065?text=Hola%2C%20quisiera%20reservar%20un%20traslado%20desde%20o%20hacia%20el%20Aeropuerto%20de%20Catamarca.";
+  "https://wa.me/5493834951771?text=Hola%2C%20quisiera%20reservar%20un%20traslado%20desde%20o%20hacia%20el%20Aeropuerto%20de%20Catamarca.";
 
 function TrasladoAeropuertoCatamarca() {
 

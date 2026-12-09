@@ -160,7 +160,7 @@ function RutaAdobe() {
           <span>✓ Ruta del Adobe</span><span>✓ Fiambalá</span><span>✓ Oratorio de los Orquera</span><span>✓ Termas de Fiambalá</span><span>✓ Andacollo y Anillaco</span><span>✓ Paradas panorámicas</span>
         </div>
 
-        <a href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20para%20la%20excursi%C3%B3n%20Fiambal%C3%A1%20%2B%20Termas%20%2B%20Ruta%20del%20Adobe." target="_blank" rel="noopener noreferrer" style={{ display: "flex", justifyContent: "center", alignItems: "center", width: "100%", padding: "16px 20px", borderRadius: "13px", background: "#176b58", color: "#fff", fontWeight: "800", textDecoration: "none", boxShadow: "0 9px 20px rgba(23,107,88,.20)", marginTop: "auto" }}>💬 Quiero esta experiencia →</a>
+        <a href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20para%20la%20excursi%C3%B3n%20Fiambal%C3%A1%20%2B%20Termas%20%2B%20Ruta%20del%20Adobe." target="_blank" rel="noopener noreferrer" style={{ display: "flex", justifyContent: "center", alignItems: "center", width: "100%", padding: "16px 20px", borderRadius: "13px", background: "#176b58", color: "#fff", fontWeight: "800", textDecoration: "none", boxShadow: "0 9px 20px rgba(23,107,88,.20)", marginTop: "auto" }}>💬 Quiero esta experiencia →</a>
         <p style={{ textAlign: "center", color: "#69727e", fontSize: ".82rem", margin: "11px 0 0" }}>Pasajero individual: consultar tarifa</p>
       </div>
     </article>
@@ -186,7 +186,7 @@ function RutaAdobe() {
 
         <div style={{ background: "#fff8e8", borderLeft: "4px solid #d59b32", borderRadius: "10px", padding: "13px 15px", color: "#70551e", fontSize: ".86rem", lineHeight: 1.5, marginBottom: "18px" }}>Alojamiento, ingreso a termas y actividades específicas se coordinan según disponibilidad.</div>
 
-        <a href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20para%20la%20Experiencia%20MT%20de%202%20d%C3%ADas%20en%20Fiambal%C3%A1." target="_blank" rel="noopener noreferrer" style={{ display: "flex", justifyContent: "center", alignItems: "center", width: "100%", padding: "16px 20px", borderRadius: "13px", background: "#ad5a20", color: "#fff", fontWeight: "800", textDecoration: "none", boxShadow: "0 9px 20px rgba(173,90,32,.18)", marginTop: "auto" }}>Consultar experiencia de 2 días →</a>
+        <a href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20para%20la%20Experiencia%20MT%20de%202%20d%C3%ADas%20en%20Fiambal%C3%A1." target="_blank" rel="noopener noreferrer" style={{ display: "flex", justifyContent: "center", alignItems: "center", width: "100%", padding: "16px 20px", borderRadius: "13px", background: "#ad5a20", color: "#fff", fontWeight: "800", textDecoration: "none", boxShadow: "0 9px 20px rgba(173,90,32,.18)", marginTop: "auto" }}>Consultar experiencia de 2 días →</a>
         <p style={{ textAlign: "center", color: "#69727e", fontSize: ".82rem", margin: "11px 0 0" }}>Pasajero individual: consultar tarifa</p>
       </div>
     </article>
@@ -800,7 +800,7 @@ function RutaAdobe() {
     </p>
 
     <a
-      href="https://wa.me/5493834696065?text=Hola%2C%20quiero%20consultar%20por%20Ruta%20del%20Adobe%20%2B%20Fiambal%C3%A1.%20Somos%20___%20personas%20y%20nos%20interesa%20la%20opci%C3%B3n%20de%20___%20d%C3%ADa%2Fs."
+      href="https://wa.me/5493834951771?text=Hola%2C%20quiero%20consultar%20por%20Ruta%20del%20Adobe%20%2B%20Fiambal%C3%A1.%20Somos%20___%20personas%20y%20nos%20interesa%20la%20opci%C3%B3n%20de%20___%20d%C3%ADa%2Fs."
       target="_blank"
       rel="noopener noreferrer"
       className="final-cta-button"

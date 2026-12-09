@@ -9,7 +9,7 @@ import aeropuertoImg from "./assets/la-rioja-aeropuerto.jpg"
 
 const MARGEN = 1.35
 
-export const WHATSAPP_NUMBER = "5493834696065"
+export const WHATSAPP_NUMBER = "5493834951771"
 
 export const wa = (text) =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`

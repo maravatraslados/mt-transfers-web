@@ -506,7 +506,7 @@ function MejorEpocaCatamarca() {
             </p>
 
             <a
-              href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20planificar%20mi%20viaje%20a%20Catamarca%20seg%C3%BAn%20la%20%C3%A9poca%20del%20a%C3%B1o."
+              href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20planificar%20mi%20viaje%20a%20Catamarca%20seg%C3%BAn%20la%20%C3%A9poca%20del%20a%C3%B1o."
               target="_blank"
               rel="noopener noreferrer"
               className="tour-detail-whatsapp"

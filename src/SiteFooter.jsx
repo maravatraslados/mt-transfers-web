@@ -78,7 +78,7 @@ function SiteFooter() {
           <p>Descubrí, planificá y viví Catamarca con experiencias y traslados pensados para vos.</p>
           <SocialLinks variant="footer" />
           <address className="footer-contact">
-            <a href="tel:+5493834696065">+54 9 3834 69-6065</a>
+            <a href="tel:+5493834951771">+54 9 3834 95-1771</a>
             <span>Maipú 2293, San Fernando del Valle de Catamarca, Catamarca</span>
           </address>
         </div>

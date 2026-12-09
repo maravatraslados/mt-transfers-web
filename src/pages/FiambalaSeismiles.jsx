@@ -47,7 +47,7 @@ function FiambalaSeismiles() {
   setOpenGraph("og:url", canonicalUrl)
   setOpenGraph("og:type", "website")
 
-  const whatsapp = "https://wa.me/5493834696065?text=Hola%2C%20quiero%20consultar%20disponibilidad%20para%20Fiambal%C3%A1%20y%20Ruta%20de%20los%20Seismiles%20de%204%20d%C3%ADas.%20Somos%20___%20personas%20y%20queremos%20viajar%20el%20___%2F___%2F___."
+  const whatsapp = "https://wa.me/5493834951771?text=Hola%2C%20quiero%20consultar%20disponibilidad%20para%20Fiambal%C3%A1%20y%20Ruta%20de%20los%20Seismiles%20de%204%20d%C3%ADas.%20Somos%20___%20personas%20y%20queremos%20viajar%20el%20___%2F___%2F___."
 
   return (
     <div className="site">

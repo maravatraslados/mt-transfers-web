@@ -203,7 +203,7 @@ function Catamarca1Dia() {
             </p>
 
             <a
-              href="https://wa.me/5493834696065?text=Hola%2C%20tengo%201%20d%C3%ADa%20para%20conocer%20Catamarca%20y%20quisiera%20que%20me%20ayuden%20a%20elegir%20una%20excursi%C3%B3n."
+              href="https://wa.me/5493834951771?text=Hola%2C%20tengo%201%20d%C3%ADa%20para%20conocer%20Catamarca%20y%20quisiera%20que%20me%20ayuden%20a%20elegir%20una%20excursi%C3%B3n."
               target="_blank"
               rel="noopener noreferrer"
               className="tour-detail-whatsapp"

@@ -705,7 +705,7 @@ function GuiaCampoPomez() {
           </div>
 
           <a
-            href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20consultar%20por%20un%20viaje%20al%20Campo%20de%20Piedra%20P%C3%B3mez."
+            href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20consultar%20por%20un%20viaje%20al%20Campo%20de%20Piedra%20P%C3%B3mez."
             target="_blank"
             rel="noopener noreferrer"
           >

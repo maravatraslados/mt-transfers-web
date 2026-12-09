@@ -174,7 +174,7 @@ function Catamarca3DiasOMas() {
               </div>
 
               <a
-                href="https://wa.me/5493834696065?text=Hola%2C%20tengo%207%20d%C3%ADas%20o%20m%C3%A1s%20para%20conocer%20Catamarca%20y%20quisiera%20armar%20un%20recorrido."
+                href="https://wa.me/5493834951771?text=Hola%2C%20tengo%207%20d%C3%ADas%20o%20m%C3%A1s%20para%20conocer%20Catamarca%20y%20quisiera%20armar%20un%20recorrido."
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -202,7 +202,7 @@ function Catamarca3DiasOMas() {
             </p>
 
             <a
-              href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20planificar%20un%20viaje%20de%203%20d%C3%ADas%20o%20m%C3%A1s%20por%20Catamarca."
+              href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20planificar%20un%20viaje%20de%203%20d%C3%ADas%20o%20m%C3%A1s%20por%20Catamarca."
               target="_blank"
               rel="noopener noreferrer"
               className="tour-detail-whatsapp"

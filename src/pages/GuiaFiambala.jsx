@@ -905,7 +905,7 @@ function GuiaFiambala() {
           </div>
 
           <a
-            href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20consultar%20por%20un%20viaje%20a%20Fiambal%C3%A1."
+            href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20consultar%20por%20un%20viaje%20a%20Fiambal%C3%A1."
             target="_blank"
             rel="noopener noreferrer"
           >

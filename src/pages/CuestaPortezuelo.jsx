@@ -237,7 +237,7 @@ function CuestaPortezuelo() {
             </div>
 
             <a
-              href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20para%20la%20excursi%C3%B3n%20Cuesta%20del%20Portezuelo."
+              href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20para%20la%20excursi%C3%B3n%20Cuesta%20del%20Portezuelo."
               target="_blank"
               rel="noopener noreferrer"
               className="tour-detail-whatsapp"
@@ -341,7 +341,7 @@ function CuestaPortezuelo() {
 
 
               <a
-                href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20para%20la%20experiencia%20Cl%C3%A1sica%20de%20Cuesta%20del%20Portezuelo%20%28Cuesta%20%2B%20Mirador%29."
+                href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20para%20la%20experiencia%20Cl%C3%A1sica%20de%20Cuesta%20del%20Portezuelo%20%28Cuesta%20%2B%20Mirador%29."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="tour-option-button"
@@ -424,7 +424,7 @@ function CuestaPortezuelo() {
 
 
               <a
-                href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20para%20la%20Experiencia%20MT%20Cuesta%20del%20Portezuelo%20%2B%20Cumbre%20%2B%20Polo%20Gim%C3%A9nez."
+                href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20para%20la%20Experiencia%20MT%20Cuesta%20del%20Portezuelo%20%2B%20Cumbre%20%2B%20Polo%20Gim%C3%A9nez."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="tour-option-button tour-option-button-featured"
@@ -1109,7 +1109,7 @@ function CuestaPortezuelo() {
             </p>
 
             <a
-              href="https://wa.me/5493834696065?text=Hola%2C%20quiero%20organizar%20una%20excursi%C3%B3n%20a%20la%20Cuesta%20del%20Portezuelo.%20Somos%20___%20personas%20y%20queremos%20viajar%20el%20___%2F___%2F___."
+              href="https://wa.me/5493834951771?text=Hola%2C%20quiero%20organizar%20una%20excursi%C3%B3n%20a%20la%20Cuesta%20del%20Portezuelo.%20Somos%20___%20personas%20y%20queremos%20viajar%20el%20___%2F___%2F___."
               target="_blank"
               rel="noopener noreferrer"
               className="final-cta-button"

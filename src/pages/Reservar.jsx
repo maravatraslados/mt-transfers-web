@@ -33,7 +33,7 @@ function Reservar() {
       `Detalles: ${form.details || "Sin detalles adicionales"}`,
     ].join("\n")
 
-    window.open(`https://wa.me/5493834696065?text=${encodeURIComponent(message)}`, "_blank")
+    window.open(`https://wa.me/5493834951771?text=${encodeURIComponent(message)}`, "_blank")
   }
 
   return (

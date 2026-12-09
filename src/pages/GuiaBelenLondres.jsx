@@ -731,7 +731,7 @@ function GuiaBelenLondres() {
         </div>
 
         <a
-          href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20consultar%20por%20un%20viaje%20a%20Bel%C3%A9n%20y%20Londres."
+          href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20consultar%20por%20un%20viaje%20a%20Bel%C3%A9n%20y%20Londres."
           target="_blank"
           rel="noopener noreferrer"
         >

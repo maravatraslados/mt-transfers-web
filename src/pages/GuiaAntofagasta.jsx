@@ -792,7 +792,7 @@ function GuiaAntofagasta() {
           </div>
 
           <a
-            href="https://wa.me/5493834696065?text=Hola%2C%20quisiera%20consultar%20por%20un%20viaje%20a%20Antofagasta%20de%20la%20Sierra."
+            href="https://wa.me/5493834951771?text=Hola%2C%20quisiera%20consultar%20por%20un%20viaje%20a%20Antofagasta%20de%20la%20Sierra."
             target="_blank"
             rel="noopener noreferrer"
           >

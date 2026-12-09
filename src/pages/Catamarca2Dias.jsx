@@ -183,7 +183,7 @@ function Catamarca2Dias() {
             </p>
 
             <a
-              href="https://wa.me/5493834696065?text=Hola%2C%20tengo%202%20d%C3%ADas%20para%20conocer%20Catamarca%20y%20quisiera%20armar%20un%20itinerario."
+              href="https://wa.me/5493834951771?text=Hola%2C%20tengo%202%20d%C3%ADas%20para%20conocer%20Catamarca%20y%20quisiera%20armar%20un%20itinerario."
               target="_blank"
               rel="noopener noreferrer"
               className="tour-detail-whatsapp"
