@@ -72,6 +72,12 @@ function Excursiones() {
   setOpenGraph("og:url", canonicalUrl)
   setOpenGraph("og:type", "website")
 
+  const featuredOffers = [
+    ["Circuito Integral de Catamarca", "120000", "/excursiones/circuito-integral-catamarca"],
+    ["Ruta del Adobe + Termas de Fiambalá", "230000", "/excursiones/ruta-del-adobe-fiambala"],
+    ["El Rodeo + Virgen Más Alta del Mundo", "110000", "/excursiones/el-rodeo-virgen"]
+  ];
+
 
   return (
     <div className="site">
@@ -81,6 +87,26 @@ function Excursiones() {
 
 
       <main className="excursiones-page">
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          name: "Excursiones en Catamarca",
+          itemListElement: featuredOffers.map(([name, price, path], index) => ({
+            "@type": "ListItem",
+            position: index + 1,
+            item: {
+              "@type": "Product",
+              name,
+              url: `https://mttransfers.com${path}`,
+              offers: {
+                "@type": "Offer",
+                price,
+                priceCurrency: "ARS",
+                url: `https://mttransfers.com${path}`
+              }
+            }
+          }))
+        })}</script>
 
         {/* HERO */}
         <section className="excursiones-hero">
@@ -912,6 +938,22 @@ function Excursiones() {
 
           </div>
 
+        </section>
+
+        <section className="excursiones-info-section">
+          <div className="section-heading">
+            <span className="section-kicker">CÓMO ELEGIR</span>
+            <h2>Elegí una excursión según tu tiempo</h2>
+            <p>Para una salida de un día podés elegir circuitos cercanos a la capital; si tenés más tiempo, las rutas del oeste y la Puna permiten conocer paisajes más alejados.</p>
+          </div>
+        </section>
+
+        <section className="excursiones-info-section">
+          <div className="section-heading">
+            <span className="section-kicker">RESERVAS</span>
+            <h2>Excursiones privadas con atención personalizada</h2>
+            <p>Los servicios se coordinan por WhatsApp según la fecha, la cantidad de personas, el punto de salida y el recorrido que quieras realizar.</p>
+          </div>
         </section>
 
       </main>

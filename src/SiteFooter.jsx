@@ -79,6 +79,7 @@ function SiteFooter() {
           <SocialLinks variant="footer" />
           <address className="footer-contact">
             <a href="tel:+5493834951771">+54 9 3834 95-1771</a>
+          <a href="mailto:contacto@mttransfers.com">contacto@mttransfers.com</a>
             <span>Maipú 2293, San Fernando del Valle de Catamarca, Catamarca</span>
           </address>
         </div>

@@ -61,10 +61,24 @@ function MejorEpocaCatamarca() {
   setOpenGraph("og:url", canonicalUrl);
   setOpenGraph("og:type", "article");
 
+  const guideFaq = [
+    ["Entonces, ¿cuál es la mejor época para viajar a Catamarca?", "El otoño y la primavera suelen ofrecer condiciones agradables para combinar distintas regiones, aunque la mejor fecha depende de las zonas y excursiones que quieras conocer."],
+    ["¿Cuándo conviene viajar a cada zona de Catamarca?", "No todas las regiones tienen el mismo clima ni la misma altura: los valles, la Puna, Fiambalá y la alta montaña requieren elegir la temporada según el recorrido."]
+  ];
+
   return (
     <div className="tour-detail-page">
 
       <SiteHeader />
+      <script type="application/ld+json">{JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: guideFaq.map(([question, answer]) => ({
+          "@type": "Question",
+          name: question,
+          acceptedAnswer: { "@type": "Answer", text: answer }
+        }))
+      })}</script>
 
       <main>
 

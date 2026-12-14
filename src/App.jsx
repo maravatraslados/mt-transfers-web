@@ -52,6 +52,11 @@ import PoliticaPrivacidad from "./pages/PoliticaPrivacidad";
 import PoliticaCookies from "./pages/PoliticaCookies";
 import TerminosCondiciones from "./pages/TerminosCondiciones";
 
+const homeFaq = [
+  ["¿Qué necesitás para tu viaje?", "Podés elegir excursiones, traslados, itinerarios o una atención personalizada según los lugares que quieras conocer en Catamarca."],
+  ["¿Cuántos días tenés para descubrir Catamarca?", "Con un día podés conocer una zona puntual; con dos o más días podés combinar paisajes, pueblos y experiencias de distintas regiones."]
+]
+
 function App() {
 
   const location = useLocation()
@@ -128,6 +133,15 @@ function App() {
         element={
           <div className="site">
       <SiteHeader />
+      <script type="application/ld+json">{JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: homeFaq.map(([question, answer]) => ({
+          "@type": "Question",
+          name: question,
+          acceptedAnswer: { "@type": "Answer", text: answer }
+        }))
+      })}</script>
 
       <main>
         <section className="hero" id="inicio">
@@ -196,7 +210,7 @@ function App() {
     <h2>¿Qué necesitás para tu viaje?</h2>
 
     <p>
-      Elegí una opción y encontrá rápidamente lo que estás buscando.
+      Para organizar tu viaje podés elegir excursiones, traslados, itinerarios o atención personalizada según los lugares que quieras conocer y el tiempo disponible.
     </p>
   </div>
 
@@ -553,7 +567,7 @@ function App() {
     <h2>¿Cuántos días tenés para descubrir Catamarca?</h2>
 
     <p>
-      Elegí el tiempo disponible y te mostramos una propuesta pensada para aprovecharlo mejor.
+      Según tengas uno, dos o más días, podés combinar paisajes, pueblos y experiencias de distintas regiones de Catamarca con una propuesta adaptada a tu viaje.
     </p>
   </div>
 
@@ -764,6 +778,10 @@ function App() {
     <span className="final-note">
       Atención personalizada · Consulta sin compromiso
     </span>
+    <address className="final-contact">
+      <a href="tel:+5493834951771">+54 9 3834 95-1771</a>
+      <a href="mailto:contacto@mttransfers.com">contacto@mttransfers.com</a>
+    </address>
   </div>
 </section>
 
