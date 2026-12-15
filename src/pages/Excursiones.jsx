@@ -87,26 +87,31 @@ function Excursiones() {
 
 
       <main className="excursiones-page">
-        <script type="application/ld+json">{JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "ItemList",
-          name: "Excursiones en Catamarca",
-          itemListElement: featuredOffers.map(([name, price, path], index) => ({
-            "@type": "ListItem",
-            position: index + 1,
-            item: {
-              "@type": "Product",
-              name,
-              url: `https://mttransfers.com${path}`,
-              offers: {
-                "@type": "Offer",
-                price,
-                priceCurrency: "ARS",
-                url: `https://mttransfers.com${path}`
-              }
+        <script type="application/ld+json">{JSON.stringify([
+          {
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            name: "Excursiones en Catamarca",
+            itemListElement: featuredOffers.map(([name, price, path], index) => ({
+              "@type": "ListItem",
+              position: index + 1,
+              item: { "@id": `https://mttransfers.com${path}#product` }
+            }))
+          },
+          ...featuredOffers.map(([name, price, path]) => ({
+            "@context": "https://schema.org",
+            "@type": "Product",
+            "@id": `https://mttransfers.com${path}#product`,
+            name,
+            url: `https://mttransfers.com${path}`,
+            offers: {
+              "@type": "Offer",
+              price,
+              priceCurrency: "ARS",
+              url: `https://mttransfers.com${path}`
             }
           }))
-        })}</script>
+        ])}</script>
 
         {/* HERO */}
         <section className="excursiones-hero">
@@ -156,8 +161,7 @@ function Excursiones() {
             </h2>
 
             <p>
-              Elegí según el lugar, el tipo de experiencia
-              y el tiempo que tengas disponible.
+              Elegí una excursión según el lugar que quieras conocer, el tipo de experiencia que busques y el tiempo disponible para recorrer Catamarca.
             </p>
 
           </div>

@@ -224,7 +224,7 @@ function App() {
 
       <p>
         Quiero conocer los principales paisajes, pueblos y experiencias
-        de Catamarca.
+        de Catamarca con una excursión organizada y adaptada al tiempo disponible.
       </p>
 
       <a
@@ -245,7 +245,7 @@ function App() {
 
       <p>
         Tengo uno o varios días y quiero saber cómo aprovechar mejor
-        mi estadía en Catamarca.
+        mi estadía en Catamarca combinando destinos cercanos y recorridos de distintas regiones.
       </p>
 
       <a href="#dias">
@@ -261,8 +261,8 @@ function App() {
       <h3>Necesito un transfer</h3>
 
       <p>
-        Aeropuerto, hotel, traslados privados o recorridos dentro
-        y fuera de Catamarca.
+        Necesito trasladarme desde el aeropuerto, el hotel o entre distintos destinos de Catamarca
+        con un servicio privado y coordinado.
       </p>
 
       <a
@@ -581,7 +581,7 @@ function App() {
 >
       <span className="day-number">1</span>
       <strong>DÍA</strong>
-      <p>Una primera experiencia para descubrir Catamarca.</p>
+      <p>Un día alcanza para conocer una primera experiencia de Catamarca con un circuito cercano, paisajes destacados y traslados coordinados.</p>
       <span className="day-link">Ver itinerario →</span>
     </a>
 
@@ -593,7 +593,7 @@ function App() {
 >
   <span className="day-number">2</span>
   <strong>DÍAS</strong>
-  <p>Naturaleza, cultura y algunos de sus grandes paisajes.</p>
+  <p>Dos días permiten combinar naturaleza, cultura y algunos de los grandes paisajes de Catamarca en un itinerario equilibrado.</p>
   <span className="day-link">Ver itinerario →</span>
 </a>
 
@@ -606,7 +606,7 @@ function App() {
   <span className="recommended">RECOMENDADO</span>
   <span className="day-number">3+</span>
   <strong>DÍAS O MÁS</strong>
-  <p>Una propuesta más completa para descubrir Catamarca con más tiempo.</p>
+  <p>Tres días o más permiten descubrir Catamarca con una propuesta completa, sumando pueblos, paisajes y excursiones de distintas regiones.</p>
   <span className="day-link">Planificar mi viaje →</span>
 </a>
 
