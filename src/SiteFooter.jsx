@@ -93,7 +93,7 @@ function SiteFooter() {
         ))}
       </div>
       <div className="footer-bottom">
-        <span>© 2026 MT Tours & Transfers</span>
+        <span>© 2026 MT Tours & Transfers · Atención por WhatsApp gestionada por <a href="https://kmagencia.com" target="_blank" rel="noopener" style={{ color: "inherit" }}>KM Soluciones Digitales</a></span>
         <div className="footer-legal-links">
           <a href="/politica-de-privacidad">Política de privacidad</a>
           <a href="/politica-de-cookies">Política de cookies</a>
